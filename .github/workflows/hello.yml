@@ -1,0 +1,14 @@
+name: Beginner Workflow
+
+on:
+  push:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - run: echo "Hello from GitHub Actions"
+      
